@@ -184,7 +184,7 @@ public class ShareReceiverActivity extends Activity {
         return "file";
     }
 
-    private static String sanitize(String s) {
+    static String sanitize(String s) {
         // keep [A-Za-z0-9._-], collapse the rest to _ ; cap length
         String r = s.replaceAll("[^A-Za-z0-9._-]", "_");
         if (r.length() > 60) r = r.substring(r.length() - 60);
