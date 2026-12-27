@@ -13,8 +13,9 @@ import java.io.InputStream;
 import java.io.OutputStream;
 
 /**
- * Transparent, instant-finish activity. Registered for ACTION_SEND */* so it
- * appears in the EMUI native share sheet under "更多" for ANY content type.
+ * Transparent, instant-finish activity. Registered for ACTION_SEND with a
+ * wildcard MIME type so it appears in the EMUI native share sheet under
+ * "更多" for ANY content type.
  *
  * Two cases:
  *   - EXTRA_TEXT present  -> old behavior: store as a plain link/row.
