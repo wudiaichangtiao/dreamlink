@@ -1,0 +1,30 @@
+# Python bytecode / venv
+__pycache__/
+*.pyc
+.venv/
+
+# Gradle / Android build outputs
+android/.gradle/
+android/build/
+android/app/build/
+*.apk
+
+# IDE
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local secrets
+pc-proxy/config.json
+
+# Runtime user data (state.json / incoming.log with real shared links)
+pc-proxy/state/
+
+# Local handoff notes (contains Gitee token in plaintext — never push to public repo)
+HANDOFF.md
+
+# Built APK (kept locally only; CI uploads its own artifact)
+apk/
